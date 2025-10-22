@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Carpintería y Ebanistería Furlan</title>
+        <link rel="icon" type="img/gif" href="photos/icons/icon_1.png">
+        <link rel="stylesheet" type="text/css" href="css/styles.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div id="title_div_1">
+                <strong>
+                    <u>
+                        <h1 id="title_1">CARPINTERÍA Y EBANISTERÍA FURLAN</h1>
+                    </u>
+                </strong>
+            </div>
+            <div id="buttons_div_1">
+                <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú" />
+                <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+                <nav class="nav" aria-label="Navegación principal">
+                    <a href="index.html"><button class="button">INICIO</button></a>
+                    <a href="works.html"><button class="button">TRABAJOS Y LÍNEA DE NEGOCIO</button></a>
+                    <a href="warning.html"><button class="button">AVISO LEGAL</button></a>
+                    <a href="contact.html"><button class="button">CONTACTO</button></a>
+                    <a href="gallery.html"><button class="button">GALERÍA</button></a>
+                </nav>
+            </div>
+        </header>
+        <div class="gallery-container">
+        <!-- Filtros -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-category="all">Todas</button>
+            <button class="filter-btn" data-category="instalaciones_deportivas">Instalaciones deportivas</button>
+            <button class="filter-btn" data-category="exteriores">Exteriores</button>
+            <button class="filter-btn" data-category="industria">Naves industriales</button>
+            <button class="filter-btn" data-category="interiores">Interiores</button>
+        </div>
+        <div class="gallery-grid" id="gallery">
+        <!-- imágenes -->
+        </div>
+    </div>
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <a class="prev">&#10094;</a>
+        <a class="next">&#10095;</a>
+    </div>
+    <script src="js/gallery.js"></script>
+  </body>
+</html>
